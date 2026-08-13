@@ -1,0 +1,10 @@
+{
+  "user_pool_id": "us-west-2_00yYNRSNc",
+  "domain": "workshop-gateway-pbkthn",
+  "client_id": "4pmvg2gm08345dd6ngodscs2c6",
+  "client_secret": "128ld8jsfeivu48nf0qdf0hsi138jmik6o4ash4o23ig77anmqhu",
+  "scope": "workshop-gateway/invoke",
+  "token_endpoint": "https://workshop-gateway-pbkthn.auth.us-west-2.amazoncognito.com/oauth2/token",
+  "discovery_url": "https://cognito-idp.us-west-2.amazonaws.com/us-west-2_00yYNRSNc/.well-known/openid-configuration",
+  "region": "us-west-2"
+}
