@@ -1,0 +1,39 @@
+{
+  "name": "CustAssistantHarness",
+  "model": {
+    "provider": "bedrock",
+    "modelId": "openai.gpt-oss-120b",
+    "apiFormat": "chat_completions"
+  },
+  "tools": [
+    {
+      "type": "agentcore_browser",
+      "name": "browser"
+    },
+    {
+      "type": "agentcore_code_interpreter",
+      "name": "code-interpreter"
+    },
+    {
+      "type": "agentcore_gateway",
+      "name": "gateway",
+      "config": {
+        "agentCoreGateway": {
+          "gatewayArn": "arn:aws:bedrock-agentcore:us-west-2:972964880367:gateway/agentcoreproject-workshop-gateway-4yyl4ohd6p",
+          "outboundAuth": {
+            "oauth": {
+              "providerArn": "arn:aws:bedrock-agentcore:us-west-2:972964880367:token-vault/default/oauth2credentialprovider/workshop-gateway-cognito",
+              "scopes": [
+                "workshop-gateway/invoke"
+              ]
+            }
+          }
+        }
+      }
+    }
+  ],
+  "skills": [],
+  "memory": {
+    "mode": "managed"
+  }
+}

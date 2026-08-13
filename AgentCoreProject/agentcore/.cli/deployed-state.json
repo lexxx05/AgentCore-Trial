@@ -1,0 +1,58 @@
+{
+  "targets": {
+    "default": {
+      "resources": {
+        "runtimes": {
+          "CustomerAssistantAgent": {
+            "runtimeId": "AgentCoreProject_CustomerAssistantAgent-niQMwmHo4u",
+            "runtimeArn": "arn:aws:bedrock-agentcore:us-west-2:972964880367:runtime/AgentCoreProject_CustomerAssistantAgent-niQMwmHo4u",
+            "roleArn": "arn:aws:iam::972964880367:role/AgentCore-AgentCoreProjec-ApplicationAgentCustomerA-lAkG4DlFzMLG"
+          }
+        },
+        "memories": {
+          "CustomerAssistantMemory": {
+            "memoryId": "AgentCoreProject_CustomerAssistantMemory-soPEsw6GGL",
+            "memoryArn": "arn:aws:bedrock-agentcore:us-west-2:972964880367:memory/AgentCoreProject_CustomerAssistantMemory-soPEsw6GGL"
+          }
+        },
+        "mcp": {
+          "gateways": {
+            "workshop-gateway": {
+              "gatewayId": "agentcoreproject-workshop-gateway-4yyl4ohd6p",
+              "gatewayArn": "arn:aws:bedrock-agentcore:us-west-2:972964880367:gateway/agentcoreproject-workshop-gateway-4yyl4ohd6p",
+              "gatewayUrl": "https://agentcoreproject-workshop-gateway-4yyl4ohd6p.gateway.bedrock-agentcore.us-west-2.amazonaws.com",
+              "targets": {
+                "data-lookup": {
+                  "targetId": "20BEIMZQW5"
+                },
+                "policy-retrieval": {
+                  "targetId": "TWEK8MZG4P"
+                }
+              }
+            }
+          }
+        },
+        "onlineEvalConfigs": {
+          "returns_agent_quality_monitor": {
+            "onlineEvaluationConfigId": "AgentCoreProject_returns_agent_quality_monitor-UY1aS63N9c",
+            "onlineEvaluationConfigArn": "arn:aws:bedrock-agentcore:us-west-2:972964880367:online-evaluation-config/AgentCoreProject_returns_agent_quality_monitor-UY1aS63N9c",
+            "agent": "CustomerAssistantAgent"
+          }
+        },
+        "harnesses": {
+          "CustAssistantHarness": {
+            "harnessId": "AgentCoreProject_CustAssistantHarness-mT0AoHihHb",
+            "harnessArn": "arn:aws:bedrock-agentcore:us-west-2:972964880367:harness/AgentCoreProject_CustAssistantHarness-mT0AoHihHb",
+            "roleArn": "arn:aws:iam::972964880367:role/AgentCoreProject_CustAssistantHarness",
+            "status": "READY",
+            "harnessVersion": 1,
+            "agentRuntimeArn": "arn:aws:bedrock-agentcore:us-west-2:972964880367:runtime/harness_AgentCoreProject_CustAssistantHarness-B3KIqO2S3G",
+            "provisioner": "cloudformation"
+          }
+        },
+        "stackName": "AgentCore-AgentCoreProject-default",
+        "deployHash": "82a71bb39fef14fc"
+      }
+    }
+  }
+}

@@ -1,0 +1,20 @@
+[
+  {
+    "name": "policy_retrieval",
+    "description": "Semantically search the return policy knowledge base for a query, optionally scoped to a country, and return matching policy excerpts.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "query": {
+          "type": "string",
+          "description": "Natural language question about return policy, e.g. 'What is the return policy for electronics?'"
+        },
+        "country": {
+          "type": "string",
+          "description": "Optional country code to scope the search to a specific region's policy, e.g. US, UK, IN"
+        }
+      },
+      "required": ["query"]
+    }
+  }
+]
